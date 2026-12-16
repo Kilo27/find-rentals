@@ -5,7 +5,7 @@ import { isoDate } from "./text.js";
 // Claude Haiku reads each advert's own words and reports the facts the filters need: it fills in what the site's own fields
 // leave out, and catches the landlord's mistakes in them (a weekly rent entered as monthly, a price typed wrong, a room
 // advertised as a house). The wording rules in text.js are what is used without it, and what its reading replaces.
-export const CHECK_MODEL = "claude-sonnet-5-5";
+export const CHECK_MODEL = "claude-haiku-5-5";
 // Part of every advert's fingerprint, so changing the prompt or the schema has every advert read again.
 const PROMPT_VERSION = 1;
 const CHECKS_PER_SCAN = 100;
